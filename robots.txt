@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://recipe-bairitsu.pages.dev/sitemap.xml
