@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://recipe-bairitsu.pages.dev/">
 <meta name="google-site-verification" content="ldJe9f6PhRv8bnPN9nav450M-7zvJVOCgRpXdodH51c" />
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9232596735095816" crossorigin="anonymous"></script>
-</head>
+<style>#quality-extra label{display:block;margin:.7rem 0}#quality-extra input:not([type=checkbox]),#quality-extra textarea{display:block;max-width:100%;box-sizing:border-box;font-size:16px;padding:.55rem}#quality-extra input:focus-visible,#quality-extra textarea:focus-visible{outline:2px solid currentColor;outline-offset:2px}#quality-extra fieldset{min-width:0}#quality-extra p{line-height:1.7}@media(max-width:600px){#quality-extra{padding:.8rem}#quality-extra input:not([type=checkbox]),#quality-extra textarea{width:100%}}</style></head>
 <body>
 <header>レシピ倍率</header>
 <main>
@@ -34,8 +34,8 @@
 <h2>使い方と計算・入力のルール</h2>
 <p>元の分量に「作る人数 ÷ 元の人数」を掛けます。2人前を5人前にする例では2.5倍です。数量は半角の整数、小数、分数に対応し、結果は小数第3位まで表示します。ものによっては味見しながら調整してください。</p>
 </section>
-</main>
-<footer>入力内容はブラウザ内で処理し、このページから外部に送信しません。 <a href="/privacy">プライバシー</a></footer>
+<section id="quality-extra" style="margin:2rem 0;padding:1rem;border:1px solid currentColor;border-radius:12px;overflow-wrap:anywhere"><h2>分量換算の実例と注意点</h2><p>2人前の米300g、水400mlを3人前にすると、米450g、水600mlです。塩や香辛料は好みに合わせて少しずつ追加し、加熱時間や鍋の大きさは単純に倍率を掛けないでください。</p><label>材料の必要量 (g) <input id="need-extra" type="number" min="0" value="450"></label><label>1袋の内容量 (g) <input id="pack-extra" type="number" min="1" value="200"></label><p id="pack-result" aria-live="polite"></p><script>(()=>{const a=document.getElementById('need-extra'),b=document.getElementById('pack-extra'),o=document.getElementById('pack-result');function run(){let x=Number(a.value),y=Number(b.value);o.textContent=x>=0&&y>0?'必要な袋数：'+Math.ceil(x/y)+' 袋 / 余り：'+(Math.ceil(x/y)*y-x).toFixed(1)+' g':'正しい数量を入力してください'}a.oninput=b.oninput=run;run()})();</script><p><small>入力例は説明用であり、実測・販売情報ではありません。</small></p></section></main>
+<footer>入力内容はブラウザ内で処理し、このページから外部に送信しません。 <a href="/privacy">プライバシー</a><div><a href="/about.html">運営方針・使い方</a></div></footer>
 <script>
 'use strict';
 const form = document.querySelector('#tool');
